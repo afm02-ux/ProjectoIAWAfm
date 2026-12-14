@@ -1,0 +1,261 @@
+/* Fondo general */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #0b192c;
+  color: #e2e8f0;
+  padding: 40px;
+}
+
+/* Contenedor de 2 columnas (Izquierda: Perfil | Derecha: Viajes) */
+.layout-principal {
+  display: flex;
+  align-items: flex-start;
+  gap: 40px;
+  max-width: 1300px;
+  margin: 0 auto;
+}
+
+/* --- COLUMNA IZQUIERDA (Perfil) --- */
+.columna-perfil {
+  flex: 0 0 380px;
+}
+
+.tarjeta-diver {
+  background-color: #132a46;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+  border: 1px solid #1e3f66;
+}
+
+.tarjeta-imagen {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  display: block;
+}
+
+.tarjeta-contenido {
+  padding: 24px;
+}
+
+.tarjeta-titulo {
+  margin: 0 0 10px 0;
+  font-size: 1.7rem;
+  color: #38bdf8;
+}
+
+.tarjeta-nivel {
+  display: inline-block;
+  background-color: #0284c7;
+  color: #ffffff;
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 5px 12px;
+  border-radius: 20px;
+  margin-bottom: 16px;
+}
+
+.tarjeta-descripcion {
+  margin: 0;
+  line-height: 1.6;
+  font-size: 0.95rem;
+  color: #cbd5e1;
+}
+
+/* --- COLUMNA DERECHA (Viajes) --- */
+.seccion-viajes {
+  flex: 1;
+}
+
+.titulo-seccion {
+  margin: 0 0 24px 0;
+  font-size: 2rem;
+  color: #38bdf8;
+  border-bottom: 2px solid #1e3f66;
+  padding-bottom: 10px;
+}
+
+.grid-viajes {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 20px;
+}
+
+.tarjeta-viaje {
+  background-color: #132a46;
+  border: 1px solid #1e3f66;
+  border-radius: 12px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 16px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.tarjeta-viaje:hover {
+  transform: translateY(-4px);
+  border-color: #38bdf8;
+}
+
+.viaje-nombre {
+  margin: 0;
+  font-size: 1.25rem;
+  color: #f8fafc;
+}
+
+.viaje-link {
+  display: inline-block;
+  text-align: center;
+  background-color: #0284c7;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: background-color 0.2s ease;
+}
+
+.viaje-link:hover {
+  background-color: #0369a1;
+}
+
+/* Adaptación para móviles */
+@media (max-width: 850px) {
+  .layout-principal {
+    flex-direction: column;
+  }
+
+  .columna-perfil {
+    flex: none;
+    width: 100%;
+    max-width: 420px;
+  }
+}
+.contenedor-destino {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.tarjeta-detalle {
+  background-color: #132a46;
+  border-radius: 16px;
+  padding: 32px;
+  margin-top: 24px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+  border: 1px solid #1e3f66;
+}
+
+.detalle-titulo {
+  margin: 0 0 12px 0;
+  font-size: 2rem;
+  color: #38bdf8;
+}
+
+.detalle-subtitulo {
+  color: #38bdf8;
+  margin: 24px 0 8px 0;
+  font-size: 1.2rem;
+}
+
+.detalle-texto {
+  margin: 0;
+  line-height: 1.6;
+  font-size: 1rem;
+  color: #cbd5e1;
+}
+/* Imagen del buceador (Página principal) */
+.tarjeta-imagen {
+  width: 100%;
+  max-width: 100%;
+  height: 260px;
+  max-height: 260px;
+  object-fit: cover;
+  display: block;
+}
+
+/* Imagen de cada punto de buceo (Páginas de destino) */
+.punto-imagen {
+  width: 100%;
+  max-width: 100%;
+  height: 380px;
+  object-fit: cover;
+  display: block;
+}
+.columna-derecha {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+/* --- PÁGINA DE ESPECIES Y GALERÍA --- */
+.contenedor-especies {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.especies-header {
+  margin: 24px 0 32px 0;
+  border-bottom: 2px solid #1e3f66;
+  padding-bottom: 16px;
+}
+
+.especie-cientifico {
+  margin: -4px 0 8px 0;
+  font-style: italic;
+  font-size: 0.9rem;
+  color: #94a3b8;
+}
+
+.especie-tipo {
+  align-self: flex-start;
+  background-color: #0284c7;
+  color: #ffffff;
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 12px;
+  margin-bottom: 8px;
+}
+
+.grid-puntos {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(380px, 1fr)); /* Prueba entre 320px y 450px */
+  gap: 28px;
+}
+.boton-favorito {
+  background-color: transparent;
+  border: none;
+  outline: none;
+  color: #facc15; /* Color amarillo dorado para la estrella */
+  font-size: 1.5rem;
+  cursor: pointer;
+  padding: 0;
+  line-height: 1;
+  transition: transform 0.2s ease;
+}
+
+.boton-favorito:hover {
+  transform: scale(1.2);
+}
+
+.boton-filtro {
+  background-color: #132a46;
+  color: #38bdf8;
+  border: 1px solid #0284c7;
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.boton-filtro:hover {
+  background-color: #0284c7;
+  color: #ffffff;
+}

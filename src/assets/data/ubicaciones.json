@@ -1,0 +1,104 @@
+{
+  "ubicaciones_buceo": [
+    {
+      "id": 1,
+      "nombre": "Isla del Toro",
+      "zona": "Calvià, Mallorca (Islas Baleares)",
+      "pais": "España",
+      "tipo": "Reserva marina y arrecife rocoso",
+      "profundidad_maxima_m": 40,
+      "imagen": "islatoro.jpg"
+    },
+    {
+      "id": 2,
+      "nombre": "Rozi",
+      "zona": "Ċirkewwa",
+      "pais": "Malta",
+      "tipo": "Pecio (remolcador hundido)",
+      "profundidad_maxima_m": 36
+      ,
+      "imagen": "p29.jpg"
+    },
+    {
+      "id": 3,
+      "nombre": "Susie's Pool",
+      "zona": "Ċirkewwa",
+      "pais": "Malta",
+      "tipo": "Arrecife poco profundo y cueva",
+      "profundidad_maxima_m": 18,
+      "imagen": "susis.jpg"
+    },
+    {
+      "id": 4,
+      "nombre": "Inland Sea / Pool",
+      "zona": "Dwejra, Gozo",
+      "pais": "Malta",
+      "tipo": "Laguna interior conectada por túnel submarino",
+      "profundidad_maxima_m": 30,
+      "imagen": "islandsea.jpg"
+    },
+    {
+      "id": 5,
+      "nombre": "Double Arch",
+      "zona": "Xwejni Bay, Gozo",
+      "pais": "Malta",
+      "tipo": "Formación rocosa (arcos submarinos)",
+      "profundidad_maxima_m": 36,
+      "imagen": "doubleacrh.jpg"
+    },
+    {
+      "id": 6,
+      "nombre": "P31",
+      "zona": "Comino",
+      "pais": "Malta",
+      "tipo": "Pecio (patrullera hundida)",
+      "profundidad_maxima_m": 20,
+      "imagen": "p31.jpg"
+    },
+    {
+      "id": 7,
+      "nombre": "Blue Hole",
+      "zona": "Dwejra, Gozo",
+      "pais": "Malta",
+      "tipo": "Pozo vertical natural y arco",
+      "profundidad_maxima_m": 26,
+      "imagen": "bluehole.jpg"
+    },
+    {
+      "id": 8,
+      "nombre": "Bendinat",
+      "zona": "Calvià, Mallorca (Islas Baleares)",
+      "pais": "España",
+      "tipo": "Pradera de posidonia y fondo rocoso",
+      "profundidad_maxima_m": 18,
+      "imagen": "bendinat.jpg"
+    },
+    {
+      "id": 9,
+      "nombre": "Yujiro Lighthouse",
+      "zona": "Hayama, Prefectura de Kanagawa",
+      "pais": "Japón",
+      "tipo": "Arrecife rocoso",
+      "profundidad_maxima_m": 20,
+      "imagen": "yujiro.jpg"
+    },
+    {
+      "id": 10,
+      "nombre": "Shirahama Wreck",
+      "zona": "Shirahama, Prefectura de Wakayama",
+      "pais": "Japón",
+      "tipo": "Pecio (barco hundido)",
+      "profundidad_maxima_m": 18,
+      "imagen": "shirahamawreck.jpeg"
+    },
+    {
+      "id": 11,
+      "nombre": "La Esponja",
+      "zona": "Ibiza / Mallorca (Islas Baleares)",
+      "pais": "España",
+      "tipo": "Islote y pared rocosa",
+      "profundidad_maxima_m": 22,
+      "imagen": "esponja.jpg"
+    }
+  ]
+}

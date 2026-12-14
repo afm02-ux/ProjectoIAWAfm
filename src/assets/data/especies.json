@@ -1,0 +1,166 @@
+{
+  "especies_marinas": [
+    {
+      "id": 1,
+      "nombre_comun": "Mero",
+      "nombre_cientifico": "Epinephelus marginatus",
+      "tipo": "Pez óseo",
+      "habitat": "Fondos rocosos y arrecifes costeros (Mediterráneo y Atlántico)",
+      "dieta": "Carnívoro (peces, crustáceos y cefalópodos)",
+      "imagen":"mero.JPG"
+    },
+    {
+      "id": 2,
+      "nombre_comun": "Ishidai",
+      "nombre_cientifico": "Oplegnathus fasciatus",
+      "tipo": "Pez óseo",
+      "habitat": "Arrecifes rocosos del Pacífico noroccidental (Japón, Corea, Taiwán)",
+      "dieta": "Carnívoro (erizos de mar, moluscos y crustáceos)",
+       "imagen":"ishidai.jpg"
+    },
+    {
+      "id": 3,
+      "nombre_comun": "Raya",
+      "nombre_cientifico": "Raja clavata",
+      "tipo": "Pez cartilaginoso",
+      "habitat": "Fondos arenosos y fangosos de aguas costeras",
+      "dieta": "Carnívoro (crustáceos, moluscos y pequeños peces)",
+       "imagen":"raya.jpg"
+    },
+    {
+      "id": 4,
+      "nombre_comun": "Pez león",
+      "nombre_cientifico": "Pterois volitans",
+      "tipo": "Pez óseo (venenoso)",
+      "habitat": "Arrecifes de coral y lagunas del Indo-Pacífico (especie invasora en el Atlántico)",
+      "dieta": "Carnívoro (peces pequeños y crustáceos)",
+       "imagen":"pezleon.JPG"
+    },
+    {
+      "id": 5,
+      "nombre_comun": "Cangrejo araña",
+      "nombre_cientifico": "Maja squinado",
+      "tipo": "Crustáceo",
+      "habitat": "Fondos rocosos y arenosos del Atlántico nororiental y Mediterráneo",
+      "dieta": "Omnívoro (algas, moluscos, equinodermos y carroña)",
+       "imagen":"canara.JPG"
+    },
+    {
+      "id": 6,
+      "nombre_comun": "Barracuda",
+      "nombre_cientifico": "Sphyraena barracuda",
+      "tipo": "Pez óseo",
+      "habitat": "Aguas tropicales y subtropicales, cerca de arrecifes y mar abierto",
+      "dieta": "Carnívoro (peces y cefalópodos)",
+       "imagen":"barracudas.JPG"
+    },
+    {
+      "id": 7,
+      "nombre_comun": "Caballito de mar",
+      "nombre_cientifico": "Hippocampus guttulatus",
+      "tipo": "Pez óseo",
+      "habitat": "Praderas de fanerógamas marinas y aguas costeras poco profundas",
+      "dieta": "Carnívoro (pequeños crustáceos y plancton)",
+       "imagen":"caballo.png"
+    },
+    {
+      "id": 8,
+      "nombre_comun": "Pez payaso",
+      "nombre_cientifico": "Amphiprion ocellaris",
+      "tipo": "Pez óseo",
+      "habitat": "Arrecifes de coral y lagunas del Indo-Pacífico, en simbiosis con anémonas",
+      "dieta": "Omnívoro (plancton, algas y pequeños crustáceos)",
+       "imagen":"pespayaso.png"
+    },
+    {
+      "id": 9,
+      "nombre_comun": "Atún",
+      "nombre_cientifico": "Thunnus thynnus",
+      "tipo": "Pez óseo",
+      "habitat": "Aguas pelágicas y abiertas del Atlántico y el Mediterráneo",
+      "dieta": "Carnívoro (peces pelágicos, calamares y crustáceos)",
+      "imagen":"atun.jpeg"
+    },
+    {
+      "id": 10,
+      "nombre_comun": "Seriola",
+      "nombre_cientifico": "Seriola dumerili",
+      "tipo": "Pez óseo",
+      "habitat": "Aguas costeras y pelágicas alrededor de arrecifes y bajos rocosos",
+      "dieta": "Carnívoro (peces pequeños y cefalópodos)",
+       "imagen":"seriola.JPG"
+    },
+    {
+      "id": 11,
+      "nombre_comun": "Pez cofre",
+      "nombre_cientifico": "Ostracion cubicus",
+      "tipo": "Pez óseo (tóxico al estresarse)",
+      "habitat": "Arrecifes de coral y lagunas del Indo-Pacífico y mar Rojo",
+      "dieta": "Omnívoro (algas, esponjas, poliquetos y pequeños crustáceos)",
+       "imagen":"pezcofre.JPG"
+    },
+    {
+      "id": 12,
+      "nombre_comun": "Raya obispo",
+      "nombre_cientifico": "Aetomylaeus bovinus",
+      "tipo": "Pez cartilaginoso",
+      "habitat": "Aguas costeras y pelágicas del Atlántico oriental y el Mediterráneo",
+      "dieta": "Carnívoro (crustáceos, moluscos y pequeños peces bentónicos)",
+       "imagen":"ovispo.jpeg"
+    },
+    {
+      "id": 13,
+      "nombre_comun": "Cigarra de mar",
+      "nombre_cientifico": "Scyllarides latus",
+      "tipo": "Crustáceo",
+      "habitat": "Fondos rocosos, cuevas y grietas del Mediterráneo y Atlántico oriental",
+      "dieta": "Carnívoro (moluscos bivalvos, lapas y equinodermos)",
+       "imagen":"cigarra.jpg"
+    },
+    {
+      "id": 14,
+      "nombre_comun": "Pez roca",
+      "nombre_cientifico": "Synanceia horrida",
+      "tipo": "Pez óseo (muy venenoso)",
+      "habitat": "Arrecifes de coral, estuarios y fondos rocosos del Indo-Pacífico",
+      "dieta": "Carnívoro (peces pequeños y crustáceos)",
+   "imagen":"pezroca.jpg"    
+    },
+      {
+      "id": 15,
+      "nombre_comun": "Caracol de mar",
+      "nombre_cientifico": "Charonia lampas",
+      "tipo": "Molusco gasterópodo",
+      "habitat": "Fondos rocosos y praderas marinas del Atlántico oriental y el Mediterráneo",
+      "dieta": "Carnívoro (estrellas de mar, erizos y otros moluscos)",
+      "imagen":"caracol.JPG"
+    },
+    {
+      "id": 16,
+      "nombre_comun": "Gobio",
+      "nombre_cientifico": "Gobius paganellus",
+      "tipo": "Pez óseo",
+      "habitat": "Fondos rocosos, charcos intermareales y aguas costeras del Mediterráneo y Atlántico",
+      "dieta": "Carnívoro (pequeños crustáceos, poliquetos y moluscos)",
+       "imagen":"gobio.JPG"
+    },
+    {
+      "id": 17,
+      "nombre_comun": "Pez rana",
+      "nombre_cientifico": "Antennarius striatus",
+      "tipo": "Pez óseo",
+      "habitat": "Fondos arenosos, rocosos y arrecifes de aguas tropicales y subtropicales (como el Indo-Pacífico)",
+      "dieta": "Carnívoro (peces pequeños y crustáceos cazados al acecho con señuelo)",
+       "imagen":"pezrana.JPG"
+    },
+    {
+      "id": 18,
+      "nombre_comun": "Morena",
+      "nombre_cientifico": "Muraena helena",
+      "tipo": "Pez óseo",
+      "habitat": "Grietas, cuevas y fondos rocosos del Mediterráneo y Atlántico oriental",
+      "dieta": "Carnívoro (peces, cefalópodos como pulpos y crustáceos)",
+       "imagen":"morena.JPG"
+    }
+  ]
+}
